@@ -1,6 +1,8 @@
 # Age-Associated Transcriptional Changes in Mouse Liver
 
-**A reproducible bulk RNA-seq analysis of Tabula Muris Senis (GSE132040)**
+**A documented bulk RNA-seq reanalysis of Tabula Muris Senis (GSE132040)**
+
+📄 **[Read the full scientific report](docs/scientific_report.md)**
 
 ## Project overview
 
