@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+
+# Downloaded and processed RNA-seq datasets
+data/raw/
+data/processed/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local analysis outputs
+# Curated final figures and tables will be published separately
+results/
+
+# Superseded exploratory scripts retained locally
+scripts/archive/
