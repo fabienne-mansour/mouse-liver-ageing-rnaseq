@@ -125,7 +125,7 @@ Gene Ontology (GO) enrichment analysis was performed to explore which biological
 
 Genes with an adjusted p-value below 0.05 were divided into two groups: those with higher expression in older mice and those with lower expression in older mice.
 
-Enrichment analysis was performed separately for these groups using GSEApy and the mouse GO Biological Process 2026 gene-set library.
+Enrichment analysis was performed separately for these groups using GSEApy (Fang et al., 2023) and the mouse GO Biological Process 2026 gene-set library.
 
 The analysis used genes that were tested in the differential-expression analysis and had available GO annotations as the background. This was important because not every gene in the genome was represented in our analysis or the annotation library.
 
@@ -133,7 +133,7 @@ Gene symbols were standardised to improve matching with the GO annotations. GO t
 
 GO terms with an adjusted p-value below 0.05 were considered significantly enriched.
 
-Enrichment analysis was performed separately for these groups using GSEApy (Fang et al., 2023) and the mouse GO Biological Process 2026 gene-set library.
+Enrichment analysis was also repeated using the plate-adjusted differential-expression results to assess whether the main biological findings remained similar.
 
 GO enrichment was used to identify biological processes associated with the gene-expression results. It did not directly measure the activity of these processes.
 
