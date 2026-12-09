@@ -27,7 +27,7 @@ The following original GEO files must be placed in `data/raw/`:
 - `GSE132040_MACA_Bulk_metadata.csv.gz`
 - `GSE132040_gene_counts.csv.gz`
 
-Instructions for downloading the original GEO files are provided in Data Sources and Provenance.
+Instructions for downloading the original GEO files are provided in [Data Sources and Provenance](data_sources.md).
 
 ## 3. Sample selection and quality control
 
