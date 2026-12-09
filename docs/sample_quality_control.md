@@ -6,7 +6,7 @@
 - **Tissue:** Mouse liver
 - **Comparison:** 3-month-old versus 18-month-old mice
 - **Initial selection:** 12 samples, six per age group
-- **Final analysis cohort:** 11 samples (six young and five older mice)
+- **Final analysis cohort:** 11 liver samples (six aged 3 months and five aged 18 months)
 
 Both sexes were represented in each age group. The final cohort included four females and seven males.
 
