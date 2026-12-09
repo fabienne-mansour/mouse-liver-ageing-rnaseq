@@ -87,7 +87,7 @@ These exploratory findings suggested that sex was an important factor associated
 
 ### 2.4 Differential-expression analysis
 
-Differential-expression analysis was performed using PyDESeq2, a Python implementation of the DESeq2 statistical approach for analysing RNA-seq count data.
+Differential-expression analysis was performed using PyDESeq2, a Python implementation of the DESeq2 statistical approach for analysing RNA-seq count data (Muzellec et al., 2023).
 
 The analysis used raw gene counts from the 11 retained liver samples and the 16,577 genes that passed expression filtering. PyDESeq2 models count data using a negative binomial distribution and accounts for differences in sequencing depth between samples.
 
@@ -133,7 +133,7 @@ Gene symbols were standardised to improve matching with the GO annotations. GO t
 
 GO terms with an adjusted p-value below 0.05 were considered significantly enriched.
 
-Enrichment analysis was also repeated using the plate-adjusted differential-expression results to assess whether the main biological findings remained similar.
+Enrichment analysis was performed separately for these groups using GSEApy (Fang et al., 2023) and the mouse GO Biological Process 2026 gene-set library.
 
 GO enrichment was used to identify biological processes associated with the gene-expression results. It did not directly measure the activity of these processes.
 
@@ -300,37 +300,37 @@ Overall, these findings suggest that ageing is associated with changes in immune
 **Figure 1. Gene-assigned library sizes across retained mouse liver samples.**  
 Total gene-assigned counts for the 11 samples included in the analysis, after excluding technical counting categories. Library sizes ranged from approximately 4.46 million to 20.83 million counts.
 
-[View Figure 1](../figures/qc_library_sizes.png)
+![Figure 1](../figures/qc_library_sizes.png)
 
 **Figure 2. Number of detected genes across retained samples.**  
 Number of genes with nonzero counts in each of the 11 retained samples, excluding technical counting categories. Detected genes ranged from 25,056 to 38,663 per sample.
 
-[View Figure 2](../figures/qc_detected_genes.png)
+![Figure 2](../figures/qc_detected_genes.png)
 
 **Figure 3. Principal component analysis of mouse liver gene expression.**  
 PCA was performed using the 500 most variable genes after CPM normalisation and log2 transformation. PC1 explained 69.3% of the variation, while PC2 explained 11.3%. The plot was used to explore age-associated patterns between samples.
 
-[View Figure 3](../figures/pca_age.png)
+![Figure 3](../figures/pca_age.png)
 
 **Figure 4. Volcano plot of age-associated differential expression.**  
 Estimated log2 fold changes and statistical significance for genes tested in the primary sex-adjusted analysis. A total of 550 genes had an adjusted p-value below 0.05.
 
-[View Figure 4](../figures/volcano_age.png)
+![Figure 4](../figures/volcano_age.png)
 
 **Figure 5. Heatmap of selected differentially expressed genes.**  
 Expression patterns of 20 selected genes across the mouse liver samples, providing a visual comparison of gene-expression differences.
 
-[View Figure 5](../figures/top20_gene_heatmap.png)
+![Figure 5](../figures/top20_gene_heatmap.png)
 
 **Figure 6. Gene Ontology Biological Process enrichment results.**  
 Visual summary of the pathway-enrichment analysis. Fatty-acid β-oxidation was significantly enriched among genes with lower expression in older mice.
 
-[View Figure 6](../figures/go_enrichment.png)
+![Figure 6](../figures/go_enrichment.png)
 
 **Figure 7. Ighm expression across individual liver samples.**  
 Sample-level expression of *Ighm*, an immunoglobulin-related gene showing higher estimated expression in older mouse liver samples.
 
-[View Figure 7](../figures/ighm_expression.png)
+![Figure 7](../figures/ighm_expression.png)
 
 ### Supplementary Tables
 
