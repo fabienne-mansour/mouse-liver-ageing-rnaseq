@@ -27,7 +27,7 @@ The following original GEO files must be placed in `data/raw/`:
 - `GSE132040_MACA_Bulk_metadata.csv.gz`
 - `GSE132040_gene_counts.csv.gz`
 
-Data acquisition instructions and source verification will be documented separately.
+Instructions for downloading the original GEO files are provided in Data Sources and Provenance.
 
 ## 3. Sample selection and quality control
 
@@ -84,4 +84,4 @@ Additional diagnostic and sensitivity scripts are available in `scripts/`.
 
 This document records the intended execution order. A complete clean-environment, end-to-end reproduction test remains to be performed.
 
-The final repository will distinguish original data, intermediate outputs, corrected statistical results and selected publication-style figures.
+The repository includes analysis scripts, selected figures and results tables. Original datasets and intermediate analysis files are excluded from Git but can be prepared using the documented workflow.
