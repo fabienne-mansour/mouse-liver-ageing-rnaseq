@@ -75,3 +75,11 @@ Pathway interpretation is also limited by incomplete annotation coverage. Differ
 The primary analysis, sensitivity analyses, scientific documentation and core-workflow reproduction checks are complete.
 
 The study remains exploratory, and independent replication by another researcher has not been performed.
+
+## Copyright and attribution
+
+© 2026 Fabienne Mansour.
+
+This project presents an independent computational reanalysis of publicly available Tabula Muris Senis data (GSE132040).
+
+The original dataset and associated research remain attributable to their respective authors. See [Data Sources and Provenance](docs/data_sources.md) for further information.
