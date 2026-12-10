@@ -56,9 +56,13 @@ Additional figures are available in the `figures/` directory.
 
 ## Reproducibility
 
-See [Data Sources and Provenance](docs/data_sources.md) for original data access and [Reproducible Analysis Pipeline](docs/pipeline_execution_order.md) for the intended execution order.
+See [Data Sources and Provenance](docs/data_sources.md) for original data access and [Reproducible Analysis Pipeline](docs/pipeline_execution_order.md) for the execution order.
 
-The complete workflow has not yet been independently tested from a fresh environment.
+The core analysis was reproduced in a separate local repository clone using a new Python 3.14.4 virtual environment and copies of the original GEO input files.
+
+Sample selection, quality control, gene filtering, statistical design, both PyDESeq2 models and GO enrichment ran successfully. All five reproduced result tables matched the committed tables for the compared numerical fields, within a relative tolerance of 1e-5.
+
+The GEO download commands, plotting scripts and remaining auxiliary scripts were not retested. The online GO annotation resource may also change over time.
 
 ## Limitations
 
@@ -68,4 +72,6 @@ Pathway interpretation is also limited by incomplete annotation coverage. Differ
 
 ## Project status
 
-Analysis and initial sensitivity checks are complete. Final documentation, repository curation and end-to-end reproducibility verification are in progress.
+The primary analysis, sensitivity analyses, scientific documentation and core-workflow reproduction checks are complete.
+
+The study remains exploratory, and independent replication by another researcher has not been performed.

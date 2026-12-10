@@ -83,4 +83,8 @@ Original datasets and intermediate count matrices are excluded from Git version 
 
 ## Reproducibility note
 
-The documented retrieval commands and complete pipeline have not yet been independently tested from a fresh environment. Reproduction verification remains part of the final project audit.
+The core analysis was successfully reproduced in a fresh local repository clone and a new Python 3.14.4 virtual environment.
+
+The reproduction test used copies of the original GEO input files from the working project. Both compressed files passed gzip integrity checks. The sample-processing, differential-expression and GO enrichment stages reproduced the verified results.
+
+The documented GEO download commands were not independently rerun during this test, and not every plotting or diagnostic script was retested.

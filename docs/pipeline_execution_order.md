@@ -82,6 +82,12 @@ Additional diagnostic and sensitivity scripts are available in `scripts/`.
 
 ## 7. Reproducibility status
 
-This document records the intended execution order. A complete clean-environment, end-to-end reproduction test remains to be performed.
+The core pipeline was reproduction-tested in December 2026 in a separate local repository clone with a newly created Python 3.14.4 virtual environment.
 
-The repository includes analysis scripts, selected figures and results tables. Original datasets and intermediate analysis files are excluded from Git but can be prepared using the documented workflow.
+Starting from copies of the original GEO files, the six data-preparation scripts, both PyDESeq2 models and three GO enrichment scripts completed successfully.
+
+Two differential-expression tables and three GO enrichment tables matched the committed results for all compared numerical fields, using a relative tolerance of 1e-5.
+
+The original GEO download commands, plotting scripts and remaining auxiliary scripts were not all retested. This was a core-workflow reproduction check, not independent replication on another system.
+
+The repository contains the analysis scripts, selected figures and results tables. Raw datasets and intermediate outputs are excluded from Git.
