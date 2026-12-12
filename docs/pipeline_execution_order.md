@@ -18,7 +18,7 @@ python -m pip install -r requirements.txt
 mkdir -p data/raw data/processed results/enrichment
 ```
 
-The environment used for development was Python 3.14.4. Installation from a clean environment has not yet been independently verified.
+The main analysis was successfully repeated in a separate copy of the repository using a new Python 3.14.4 environment and copies of the original GEO data files. The data download commands and some additional scripts were not tested again.
 
 ## 2. Input datasets
 
